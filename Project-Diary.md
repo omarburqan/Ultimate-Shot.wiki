@@ -98,7 +98,7 @@ me and my partner discussed about working on game by which how can we distribute
 
 ### Date 3.12.2018
 it was a meeting with Mr Dan we discussed  some subjects about the game and multiplayer and we talked about the map and race track, we talked about the shooting system and weapon pickup bug and how can we fix it by using Command RPC in C#(to send to the server each movement the player do), and also talked about the Profiler in unity engine and we saw how the FPS is distributed and how much each script consume.
-# a meeting was decided to 18.12.2018
+### a meeting was decided to 18.12.2018
 
 ### Date 10.12.2018 
 we added a simple map and a track for the game and decided to make checkpoints for the race. 
