@@ -103,7 +103,8 @@ it was a meeting with Mr Dan we discussed  some subjects about the game and mult
 ### Date 10.12.2018 
 we added a simple map and a track for the game and decided to make checkpoints for the race. 
 
-
+### Date 16.12.2018 
+checkpoints was added successfully to the race of the  game.
  
  
 
