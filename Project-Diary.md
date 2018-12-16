@@ -49,7 +49,7 @@ we though about the main character in the game which its the shooter(person) .
 
 ### Date 1.10.2018 
 
-we finished the multiplayer and checked that it is not laggy when syncing whether it is LAN OR WAN
+we finished the multiplayer and checked that it is smooth sync when syncing whether it is LAN OR WAN
 
 ### Date 2.10.2018
 
@@ -105,6 +105,7 @@ we added a simple map and a track for the game and decided to make checkpoints f
 
 ### Date 16.12.2018 
 checkpoints was added successfully to the race of the  game.
+shooting system was edited to work on more than 1 player(but still working on syncing each movement to every clients).
  
  
 
