@@ -106,7 +106,15 @@ we added a simple map and a track for the game and decided to make checkpoints f
 ### Date 16.12.2018 
 checkpoints was added successfully to the race of the  game.
 shooting system was edited to work on more than 1 player(but still working on syncing each movement to every clients).
- 
+
+### Date 18.12.2018
+our meeting with Mr Dan had a place on this date and we talked about the development of the game and how can we fix the bug that we had and new meeting was appointed on 13.1.2019.
+he also asked us to do some new tasks we are working on it until the next meeting
+
+### Date 20.12.2018
+syncing information about adding weapon and dropping between every client is done successfully now working on reloading and shooting.
+
+### new scripts will be committed soon on GitHub .
  
 
 
