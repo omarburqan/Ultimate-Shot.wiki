@@ -114,6 +114,12 @@ he also asked us to do some new tasks we are working on it until the next meetin
 ### Date 20.12.2018
 syncing information about adding weapon and dropping between every client is done successfully now working on reloading and shooting.
 
+### Date 23.12.2018 
+syncing information about shooting(with sound for shooting) and changing weapon (active/not) and reloading was added successfully .
+
+### Date 25.12.2018 
+learned to shoot with ray-cast and making a health manager for players when they get shot now working on making it multiplayer still there is a bug in ray-cast for multiplayer.
+
 ### new scripts will be committed soon on GitHub .
  
 
