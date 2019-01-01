@@ -120,7 +120,13 @@ syncing information about shooting(with sound for shooting) and changing weapon 
 ### Date 25.12.2018 
 learned to shoot with ray-cast and making a health manager for players when they get shot now working on making it multiplayer still there is a bug in ray-cast for multiplayer.
 
-### new scripts will be committed soon on GitHub .
+### Date 29.12.2018
+finished the health  manager for the shooters and a death animation was added successfully
+
+### Date 1.12.2018 
+finished the health manager for the drivers and some effects for car health was added succesfully
+
+## new scripts will be committed soon on GitHub .
  
 
 
