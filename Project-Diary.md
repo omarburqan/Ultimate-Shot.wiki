@@ -124,7 +124,7 @@ learned to shoot with ray-cast and making a health manager for players when they
 finished the health  manager for the shooters and a death animation was added successfully
 
 ### Date 1.12.2018 
-finished the health manager for the drivers and some effects for car health was added succesfully
+finished the health manager for the drivers and some effects for car health was added successfully
 
 ## new scripts will be committed soon on GitHub .
  
