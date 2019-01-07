@@ -129,7 +129,8 @@ finished the health manager for the drivers and some effects for car health was 
 ### Date 4.1.2018 
 scripting the game manager so i control the status of the game for each player(kills,score,checkpoints score)
 
-
+### Date 7.1.2018 
+finished making the Ragdoll for the character when gets hit by a car (car run over Players)
  
 
 
