@@ -132,7 +132,8 @@ scripting the game manager so i control the status of the game for each player(k
 ### Date 7.1.2018 
 finished making the Ragdoll for the character when gets hit by a car (car run over Players)
  
-
+### Date 9.1.2018
+i made a new lap for the race in the same map.
 
 
 
