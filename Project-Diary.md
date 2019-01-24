@@ -123,17 +123,25 @@ learned to shoot with ray-cast and making a health manager for players when they
 ### Date 29.12.2018
 finished the health  manager for the shooters and a death animation was added successfully
 
-### Date 1.12.2018 
+### Date 12.1.2019 
 finished the health manager for the drivers and some effects for car health was added successfully
 
-### Date 4.1.2018 
+### Date 4.1.2019
 scripting the game manager so i control the status of the game for each player(kills,score,checkpoints score)
 
-### Date 7.1.2018 
-finished making the Ragdoll for the character when gets hit by a car (car run over Players)
+### Date 7.1.2019
+finished making the Rag-doll for the character when gets hit by a car (car run over Players)
  
-### Date 9.1.2018
+### Date 9.1.2019
 i made a new lap for the race in the same map.
 
+### Date 10-1-2019 --- 19-1-2019
+we had a final project for Android course so we were busy and didn't work on unity.
 
+### Date 20-1-2019
+Added a new maps for the game which will be chosen randomly by the Game-Manager.
+added score for shooter and drivers when he kills or destroy other players.
+
+### Date 23-1-2019 
+Player User-Interface for health-bars added successfully 
 
