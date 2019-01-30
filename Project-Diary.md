@@ -156,5 +156,5 @@ each player  has a different color so in scoreboard the font will be colored wit
 each player can write a nickname for him so he can know with who he is playing .
 
 ### Date 30-1-2019 
-making a special canvas above each player for team-mates.
+adding Name-plates for players. so each player will know who is his partner.
 
