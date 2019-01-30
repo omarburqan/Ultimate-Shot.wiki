@@ -145,3 +145,16 @@ added score for shooter and drivers when he kills or destroy other players.
 ### Date 23-1-2019 
 Player User-Interface for health-bars added successfully 
 
+### Date 25-1-2019 
+each player can specify the team he want to play with he we prevented friendly fire 
+
+### Date 27-1-2019 
+made a scoreboard for all players so everyone can see his score and team mate score and all players. 
+
+### Date 29-1-2019 
+each player  has a different color so in scoreboard the font will be colored with the color that he chooses 
+each player can write a nickname for him so he can know with who he is playing .
+
+### Date 30-1-2019 
+making a special canvas above each player for team-mates.
+
