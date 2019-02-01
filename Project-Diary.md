@@ -5,8 +5,6 @@ This section is our personal diary. In this diary we will document our meetings(
 ***
 The following documentations are written retrospective as part of College demand to keep personal diary for the project.
 
-# Meeting
-
 ### Date:29.7.18
 
 We sent an email to Dan nirel describing the game in general and how each team can win so Mr Dan pointed us to some new things in the name such as each team collects points by doing tasks in the game and the team which collect more points he has more advantage to win, and the racing car and the weapon which the shooters uses can level up like less recoil... and more acceleration for the car for example.
