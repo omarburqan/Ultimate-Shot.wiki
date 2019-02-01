@@ -158,3 +158,5 @@ each player can write a nickname for him so he can know with who he is playing .
 ### Date 30-1-2019 
 adding Name-plates for players. so each player will know who is his partner.
 
+### Date 1-02-2019 
+adding rules for the game in order to change laps or if team mate died 
