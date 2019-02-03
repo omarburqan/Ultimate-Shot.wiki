@@ -158,3 +158,8 @@ adding Name-plates for players. so each player will know who is his partner.
 
 ### Date 1-02-2019 
 adding rules for the game in order to change laps or if team mate died 
+
+### Date 3-02-2019 Meeting with Mr Dan 
+we talked about the status of the project(game) and discussed about UML diagrams and program checks(בדיקות תוכנה) and results for Version A.
+we discussed about the video for Version A 
+
