@@ -163,3 +163,9 @@ adding rules for the game in order to change laps or if team mate died
 we talked about the status of the project(game) and discussed about UML diagrams and program checks(בדיקות תוכנה) and results for Version A.
 we discussed about the video for Version A 
 
+### Date 6-02-2019
+added a limit for the maps in the game so the players cant go outside the map .
+
+### Date 10-02-2019 
+fixing some bugs we found when a car ran over a player .
+
