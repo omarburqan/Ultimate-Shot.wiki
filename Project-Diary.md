@@ -174,6 +174,7 @@ Edited the Network Lobby so :
 
 ### Date 30-1-2019 
 adding Name-plates for players. so each player will know who is his partner.
+![](https://raw.githubusercontent.com/omarburqan/Ultimate-Shot/master/Images/teams.jpg)
 
 ### Date 1-02-2019 
 adding rules for the game in order to change laps or if team mate died 
