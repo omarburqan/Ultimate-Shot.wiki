@@ -39,48 +39,52 @@ we started working with the code by using unity engine first of all we started w
 
 ### Date 27.9.2018 
 
-we continued working on the player movement and its camera movement.
-
-### Date 28.9.2018
-
-we though about the main character in the game which its the shooter(person) .
+we used [Mixamo](https://www.mixamo.com/#/?page=1&type=Character) and downloaded a character. and implemented it in unity engine, after that we started scripting some normal thing like trasform up and down in Y axis  to check if multiplayer is 
+still working fine 
 
 ### Date 1.10.2018 
+first: we connected the main player which will follow the player in the game to player that was download from [Mixamo](https://www.mixamo.com/#/?page=1&type=Character).
+second: start scripting the character movement and it's animation,
 
-we finished the multiplayer and checked that it is smooth sync when syncing whether it is LAN OR WAN
+### Date 3.10.2018 
 
-### Date 2.10.2018
-
-we used Mixamo and downloaded a character and its animation and we implemented it in unity engine.
-
-### Date 4.10.2018
-
-we worked on the player movement and it's basic behavior 
+we finish checking the multiplayer syncing after scripting some code for movement and camera and verified that it still smooth sync whether it is LAN OR WAN.
+this was made in order to know whether the code that was written is taking much Time complexity or not 
 
 ### Date 6.10.2018 
 
-we implemented a script on the character so the character will have a super power which is fly-behavior,the shooter person which the player control will have an advantage of fly.
+we started working on the special power that the shooter will have in game and though about using a fly power so he can fly and follow the cars.
+so we implented a fly animation for the character and started scripting C# code for flying.
 
-### Date 10.10.2018
+### Date 9.10.2018 
 
-we attached an aim to player so he can use it when he want to shot.
+we used a Network-Animator component which is in unity engine in order to sync every animation to all players correct .
+
+
+### Date 12.10.2018
+
+we made the aim and scope for player so he can use it when he want to shot something. 
 
 ### Date 15.10.2018
-we implemented the network lobby manager and we still working to edit as we want.
+
+we implemented the [Unity Network Lobby](https://assetstore.unity.com/packages/essentials/network-lobby-41836) and we still working to edit as we want.
 
 ### Date 20.10.2018
 
-we chose a package to implement from the unity asset store for the cars which will be used in the game which we will work on it after we finish the edition of the network lobby manager so each player can choose which team he want to play with and the type of player (shooter,drive)
+we choose a package  from the unity asset store for the cars [Realistic Car Controller (https://assetstore.unity.com/packages/tools/physics/realistic-car-controller-16296)
+and used the Main car inside the game and checked that everything is working fine.
+
+### Date 25.10.2018
+
+Still learning unity custom HUD so we can edit  Network Lobby according to the requirement of the game.
 
 ### Date 1.11.2018
+Network lobby was edited succesfully.
+![Choose your player ](https://raw.githubusercontent.com/omarburqan/Ultimate-Shot/master/changing-to-driver.png)
 
-Still learning unity custom HUD so we can finish the lobby manager .
 
 ### Date 6.11.2018
 we edited טופס הצעה because Mr Dan showed us some mistakes . 
-
-### Date 10.11.2018 
-we finished the lobby manager so each player can join the game with game prefab which he choose.
 
 ### Date 17.11.2018 
 we made the character cover system by walls or anything else in the map. 
