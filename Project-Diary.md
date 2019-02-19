@@ -129,11 +129,17 @@ learned to shoot with ray-cast and making a health manager for players when they
 ### Date 29.12.2018
 finished the health  manager for the shooters and a death animation was added successfully
 
+### Date 3.1.2018 -- 7.1.2018
+by using the raycast each player when he shoots another player (driver or shooter) he tells the server for example:
+player1 shots player2 so the server can use the TakeDamage Method in Healthmanager scripts and reduces the healthpoints.
+and if the player died the server will increase the Score for the killer player.
+ 
 ### Date 12.1.2019 
 finished the health manager for the drivers and some effects for car health was added successfully
 
 ### Date 4.1.2019
-scripting the game manager so i control the status of the game for each player(kills,score,checkpoints score)
+scripting the game manager so i control the status of the game for each player(kills,score,checkpoints, score)
+when the cars finished the first group of checkpoints it will be appear some new checkpoints to be done in the same Lap.
 
 ### Date 7.1.2019
 finished making the Rag-doll for the character when gets hit by a car (car run over Players)
@@ -146,7 +152,7 @@ we had a final project for Android course so we were busy and didn't work on uni
 
 ### Date 20-1-2019
 Added a new maps for the game which will be chosen randomly by the Game-Manager.
-added score for shooter and drivers when he kills or destroy other players.
+added score-UserInterface for shooter and drivers when he kills or destroy other players.
 
 ### Date 23-1-2019 
 Player User-Interface for health-bars added successfully 
@@ -155,11 +161,13 @@ Player User-Interface for health-bars added successfully
 each player can specify the team he want to play with he we prevented friendly fire 
 
 ### Date 27-1-2019 
-made a scoreboard for all players so everyone can see his score and team mate score and all players. 
+made a scoreboard for all players so everyone can see his score and team mate score and all players status Dead or Alive.
+![](https://github.com/omarburqan/Ultimate-Shot/blob/master/Score.png)
 
 ### Date 29-1-2019 
 each player  has a different color so in scoreboard the font will be colored with the color that he chooses 
 each player can write a nickname for him so he can know with who he is playing .
+![Room](https://github.com/omarburqan/Ultimate-Shot/blob/master/Untitled.png)
 
 ### Date 30-1-2019 
 adding Name-plates for players. so each player will know who is his partner.
