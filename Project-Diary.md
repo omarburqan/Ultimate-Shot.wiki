@@ -6,39 +6,31 @@ This section is our personal diary. In this diary we will document our meetings(
 The following documentations are written retrospective as part of College demand to keep personal diary for the project.
 
 ### Date:29.7.18
-
 We sent an email to Dan nirel describing the game in general and how each team can win so Mr Dan pointed us to some new things in the name such as each team collects points by doing tasks in the game and the team which collect more points he has more advantage to win, and the racing car and the weapon which the shooters uses can level up like less recoil... and more acceleration for the car for example.
 after that Mr Dan asked us to make market exploration and we pointed a meeting by using Skype.
 
 ### Date 26.8.18
-
 Market exploration was created,Me and my partner met to form the review and sent it to Mr Dan to view it there was a misunderstanding and we repeated the review one more again adding new games and how can we make this game by using GTA5 mod.
 
 ### Date 30.8.2018
-
 It was the first time meeting with Mr Dan nirel by using Skype. and we discussed the game and the market exploration. and he asked us to create Requirements Document, and pointed a new meeting after a week.
 and we completed טופס התנעה in jce moodle so Mr Dan can sign it.
 
 ### Date 5.9.2018
-
 Me and My Partner create the Requirements Document and sent it to Mr Dan by email.
 
 ### Date 6.9.2018
-
 it was a meeting with Mr Dan by Skype we discussed the Requirements Document and Mr Dan pointed us to some new things we can take advantage from it such as Unity asset store and a tutorial in YouTube to make a game like GTA.
 and he asked us to do some tasks in unity engine such as the multiplayer thing and the character which will be used and the package of racing cars which we will use in the game.
 
 ### Date 20.9.2018
-
 we met with Mr Dan discussed the problems we met in the multiplayer and we showed him the character and its movement and animations.
 Mr Dan asked to some new tasks such a repository in git-hub and a project Diary to do until the next meeting which was pointed to 16.10.18 and then it was delayed to 6.11.18.
 
 ### Date 25.9.2018
-
 we started working with the code by using unity engine first of all we started with the character properties and multiplayer,such as game manager and input controller,and its events.
 
 ### Date 27.9.2018 
-
 we used [Mixamo](https://www.mixamo.com/#/?page=1&type=Character) and downloaded a character. and implemented it in unity engine, after that we started scripting some normal thing like trasform up and down in Y axis  to check if multiplayer is 
 still working fine 
 
@@ -47,53 +39,62 @@ first: we connected the main player which will follow the player in the game to 
 second: start scripting the character movement and it's animation,
 
 ### Date 3.10.2018 
-
 we finish checking the multiplayer syncing after scripting some code for movement and camera and verified that it still smooth sync whether it is LAN OR WAN.
 this was made in order to know whether the code that was written is taking much Time complexity or not 
 
 ### Date 6.10.2018 
-
 we started working on the special power that the shooter will have in game and though about using a fly power so he can fly and follow the cars.
 so we implented a fly animation for the character and started scripting C# code for flying.
 
 ### Date 9.10.2018 
-
 we used a Network-Animator component which is in unity engine in order to sync every animation to all players correct .
 
-
 ### Date 12.10.2018
-
-we made the aim and scope for player so he can use it when he want to shot something. 
+implented some new Animation for the game player in order to use it.
+so we used the Aim Animation to make the player aim when he want to shot.
 
 ### Date 15.10.2018
-
 we implemented the [Unity Network Lobby](https://assetstore.unity.com/packages/essentials/network-lobby-41836) and we still working to edit as we want.
+![Network Lobby](https://raw.githubusercontent.com/omarburqan/Ultimate-Shot/master/lobby.png)
 
 ### Date 20.10.2018
-
 we choose a package  from the unity asset store for the cars [Realistic Car Controller (https://assetstore.unity.com/packages/tools/physics/realistic-car-controller-16296)
 and used the Main car inside the game and checked that everything is working fine.
 
 ### Date 25.10.2018
-
 Still learning unity custom HUD so we can edit  Network Lobby according to the requirement of the game.
 
 ### Date 1.11.2018
 Network lobby was edited succesfully.
 ![Choose your player ](https://raw.githubusercontent.com/omarburqan/Ultimate-Shot/master/changing-to-driver.png)
 
-
 ### Date 6.11.2018
 we edited טופס הצעה because Mr Dan showed us some mistakes . 
 
-### Date 17.11.2018 
-we made the character cover system by walls or anything else in the map. 
+### Date 10.11.2018 
+started scripting some new code in the network lobby in order to take the player input to spawn the correct game player he want to play with (Driver Or Shooter).
+![in-game](https://raw.githubusercontent.com/omarburqan/Ultimate-Shot/master/in-game.png)
 
-### Date 21.11.2018
-finally we could implement the package of unity asset store for car controller and some other prefabs of cars and we worked on spawning it in the multiplayer mode.
+### Date 13.11.2018
+working on the shooting system and guns for player.
 
+### Date 15.11.2018 
+implemented [Modern Weapons Package](https://assetstore.unity.com/packages/3d/props/guns/modern-weapons-pack-14233)
+
+### Date 18.11.2018 
+Scripting the [WeaponScript](https://github.com/omarburqan/Ultimate-Shot/blob/master/WeaponScripts/InteractiveWeapon.cs) and it's properties for Example:
+* Weapon shot sound when dropping picking reloading
+* srpite to show on screen HUD.
+* Damage of one shot, recoilAngle.
+* Weapon Mode.
+* totalBullets, Magazine bullets, ..etc
+
+### Date 21.11.2018 
+Working on the interact between the player and Weapon when picking up or dropping the gun.
+and syncing everything to all client in the correct way. 
+ 
 ### Date 25.11.2018 
-we finished the shooting system for the character and now we are working on testing that everything is work perfect in the multiplayer mode (because we found a bug in pick up weapon when there is more than 1 player) 
+we finished the shooting system for the character and now we are working on testing that everything is work perfect in the multiplayer mode (because we found a bug in pick up weapon when there is more than 3 player).
 
 ### Date 27.11.2018 
 me and my partner discussed about working on game by which how can we distribute the work and what should each one of us do.
@@ -104,10 +105,13 @@ it was a meeting with Mr Dan we discussed  some subjects about the game and mult
 
 ### Date 10.12.2018 
 we added a simple map and a track for the game and decided to make checkpoints for the race. 
+and started scripting CheckPointScript for the car in order to deal with the checkpoints.
+
+### Date 13.12.2018
+checkpoints was added successfully to the race of the  game.
 
 ### Date 16.12.2018 
-checkpoints was added successfully to the race of the  game.
-shooting system was edited to work on more than 1 player(but still working on syncing each movement to every clients).
+shooting system was edited to work on more than 3 player(but still working on syncing each movement to every clients).
 
 ### Date 18.12.2018
 our meeting with Mr Dan had a place on this date and we talked about the development of the game and how can we fix the bug that we had and new meeting was appointed on 13.1.2019.
