@@ -169,3 +169,9 @@ added a limit for the maps in the game so the players cant go outside the map .
 ### Date 10-02-2019 
 fixing some bugs we found when a car ran over a player .
 
+### Date 15-02-2019 
+creating the video for Version A and it's report .
+
+### Date 18-02-2019 
+fixing the video and the report according to Mr Dan Niral notes .
+
