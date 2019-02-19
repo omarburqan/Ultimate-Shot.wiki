@@ -165,8 +165,11 @@ made a scoreboard for all players so everyone can see his score and team mate sc
 ![](https://github.com/omarburqan/Ultimate-Shot/blob/master/Score.png)
 
 ### Date 29-1-2019 
-each player  has a different color so in scoreboard the font will be colored with the color that he chooses 
-each player can write a nickname for him so he can know with who he is playing .
+Edited the Network Lobby so :
+* each player  has a different color so in scoreboard the font will be colored with the color that he chooses 
+* each player can write a nickname for him.
+* this NickName will appear in Scoreboard for all players.
+* each player can choose his tasks Driver or Shooter and which team he want to play with.
 ![Room](https://raw.githubusercontent.com/omarburqan/Ultimate-Shot/master/Lobby2.png)
 
 ### Date 30-1-2019 
