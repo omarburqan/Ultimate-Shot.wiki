@@ -55,7 +55,7 @@ so we used the Aim Animation to make the player aim when he want to shot.
 
 ### Date 15.10.2018
 we implemented the [Unity Network Lobby](https://assetstore.unity.com/packages/essentials/network-lobby-41836) and we still working to edit as we want.
-![Network Lobby](https://raw.githubusercontent.com/omarburqan/Ultimate-Shot/master/lobby.png)
+![Network Lobby](https://raw.githubusercontent.com/omarburqan/Ultimate-Shot/master/Images/lobby.png)
 
 ### Date 20.10.2018
 we choose a package  from the unity asset store for the cars [Realistic Car Controller (https://assetstore.unity.com/packages/tools/physics/realistic-car-controller-16296)
@@ -66,14 +66,14 @@ Still learning unity custom HUD so we can edit  Network Lobby according to the r
 
 ### Date 1.11.2018
 Network lobby was edited succesfully.
-![Choose your player ](https://raw.githubusercontent.com/omarburqan/Ultimate-Shot/master/changing-to-driver.png)
+![Choose your player ](https://raw.githubusercontent.com/omarburqan/Ultimate-Shot/master/Images/changing-to-driver.png)
 
 ### Date 6.11.2018
 we edited טופס הצעה because Mr Dan showed us some mistakes . 
 
 ### Date 10.11.2018 
 started scripting some new code in the network lobby in order to take the player input to spawn the correct game player he want to play with (Driver Or Shooter).
-![in-game](https://raw.githubusercontent.com/omarburqan/Ultimate-Shot/master/in-game.png)
+![in-game](https://raw.githubusercontent.com/omarburqan/Ultimate-Shot/master/Images/in-game.png)
 
 ### Date 13.11.2018
 working on the shooting system and guns for player.
@@ -162,7 +162,7 @@ each player can specify the team he want to play with he we prevented friendly f
 
 ### Date 27-1-2019 
 made a scoreboard for all players so everyone can see his score and team mate score and all players status Dead or Alive.
-![](https://github.com/omarburqan/Ultimate-Shot/blob/master/Score.png)
+![](https://github.com/omarburqan/Ultimate-Shot/blob/master/Images/Score.png)
 
 ### Date 29-1-2019 
 Edited the Network Lobby so :
@@ -170,7 +170,7 @@ Edited the Network Lobby so :
 * each player can write a nickname for him.
 * this NickName will appear in Scoreboard for all players.
 * each player can choose his tasks Driver or Shooter and which team he want to play with.
-![Room](https://raw.githubusercontent.com/omarburqan/Ultimate-Shot/master/Lobby2.png)
+![Room](https://raw.githubusercontent.com/omarburqan/Ultimate-Shot/master/Images/Lobby2.png)
 
 ### Date 30-1-2019 
 adding Name-plates for players. so each player will know who is his partner.
