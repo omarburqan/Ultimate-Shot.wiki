@@ -195,3 +195,20 @@ creating the video for Version A and it's report .
 ### Date 18-02-2019 
 fixing the video and the report according to Mr Dan Niral notes .
 
+### Date 20-2-2019 --- 18-3-2019
+we were busy due to Exams for the college , so we didn't work on our project.
+
+### Date 19-3-2019
+fixing a bug when the driver ran over other players .
+
+### Date 20-3-2019 
+adding some new Maps due to make racing levels so after the end of each map new map will be loaded and the race will continue with some new development for shooter and driver.
+
+### Date 22-3-2019 
+each checkpoint the driver pass his team mate will know where he is by disabling each checkpoint that the driver passed in.
+
+### Date 25-3-2019
+count down panel when first driver reach last checkpoint in a certain map in order to give a short time to the end of the race if not a new map will loaded without end for other players. and new race will start but the same score will continue.
+
+
+
