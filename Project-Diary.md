@@ -210,5 +210,12 @@ each checkpoint the driver pass his team mate will know where he is by disabling
 ### Date 25-3-2019
 count down panel when first driver reach last checkpoint in a certain map in order to give a short time to the end of the race if not a new map will loaded without end for other players. and new race will start but the same score will continue.
 
+### Date 1-4-2019
+weapon and car upgrade when each level starts 
+
+### Date 5-4-2019 
+adding new weapons (Sniper Rifle) with scope aim, adding new car to the game 
+
+
 
 
