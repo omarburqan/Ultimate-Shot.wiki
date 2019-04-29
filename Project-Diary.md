@@ -223,10 +223,10 @@ adding fly limits for the shooter and adding shield for cars in order to protect
 implement new package of power up in order to use it on the map.
 
 ### Date 19-4-2019
-creating colliders for the new maps in order to protect the players from falling under ground. with using Blender and some Code in Scripts -CreateCollider-
+creating colliders for the new maps in order to protect the players from falling under ground. with using Blender and some Code in Scripts [CreateColliders](https://github.com/omarburqan/Ultimate-Shot/blob/master/OtherScripts/CreateColliders.cs)
 
 ### Date 25-4-2019
-adding new scripts to place powers up on the race track in a random way. script name -PlacePowerUp-
+adding new scripts to place powers up on the race track in a random way. script name [PlacePowerUps](https://github.com/omarburqan/Ultimate-Shot/blob/master/OtherScripts/placePowerUps.cs)
 
 ### Date 29-4-2019 
 adding functions when each player hits the power up (restore health,fly points,defense , shot for car)
