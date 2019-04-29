@@ -216,6 +216,21 @@ weapon and car upgrade when each level starts
 ### Date 5-4-2019 
 adding new weapons (Sniper Rifle) with scope aim, adding new car to the game 
 
+### Date 9-4-2019
+adding fly limits for the shooter and adding shield for cars in order to protect it.
+
+### Date 13-4-2019
+implement new package of power up in order to use it on the map.
+
+### Date 19-4-2019
+creating colliders for the new maps in order to protect the players from falling under ground. with using Blender and some Code in Scripts -CreateCollider-
+
+### Date 25-4-2019
+adding new scripts to place powers up on the race track in a random way. script name -PlacePowerUp-
+
+### Date 29-4-2019 
+adding functions when each player hits the power up (restore health,fly points,defense , shot for car)
+
 
 
 
