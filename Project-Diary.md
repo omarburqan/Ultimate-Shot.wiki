@@ -232,5 +232,38 @@ adding new scripts to place powers up on the race track in a random way. script 
 adding functions when each player hits the power up (restore health,fly points,defense , shot for car)
 
 
+### Date 5-5-2019
+adding more power up to the game and it's function (plazma "less control",a ball to interrupt the car speed)
+
+### Date 13-05-2019
+fixing some bug in the new maps colliders
+
+### Date 21-5-2019
+submission of beta report to review by Mr Dan 
+
+### Date 30-5-2019
+Complete the project , except for few bug or UI fix 
+
+### Date  6-6-2019 
+Submission the final report to review by Mr Dan 
+
+### Date 13-6-2019
+Submission the Video of beta to Mr Dan 
+
+### Date 20-6-2019
+Submission the power point slides of the presentation to Mr Dan
+
+### Date 27-06-2019
+The final report and video are ready (complete)
+
+### Date 30-6-2019
+Submission the final report and video to Mr Assaf 
+
+### Date 7/9-7-2019
+the final presentation (Examination)
+
+### 18-7-2019 
+presentation of the project
+
 
 
