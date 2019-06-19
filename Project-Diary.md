@@ -259,10 +259,10 @@ The final report and video are ready (complete)
 ### Date 30-6-2019
 Submission the final report and video to Mr Assaf 
 
-### Date 7/9-7-2019
+### Date 8-7-2019
 the final presentation (Examination)
 
-### 18-7-2019 
+### Date 18-7-2019 
 presentation of the project
 
 
